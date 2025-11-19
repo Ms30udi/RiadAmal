@@ -22,11 +22,11 @@ const Navbar = () => {
 
     return (
         <nav
-            className={`fixed top-0 left-0 right-0 z-[9999] px-4 md:px-6 py-3 md:py-4 transition-all duration-300 ${
+            className={`fixed top-0 left-0 right-0 z-[9999] px-4 md:px-6 py-3 md:py-2 transition-all duration-300 ${
                 isScrolled ? 'bg-[#916264] shadow-md' : 'bg-transparent'
             }`}
         >
-            <div className="max-w-7xl mx-auto flex items-center justify-between">
+            <div className="max-w-5xl mx-auto flex items-center justify-between">
                 <Link to="/" className="flex items-center gap-2">
                     <img src="/assets/logo/newlogo1.png" alt="Riad Amal"  className="h-15 w-15 md:h-20 md:w-20 drop-shadow-lg"  />
                 </Link>
