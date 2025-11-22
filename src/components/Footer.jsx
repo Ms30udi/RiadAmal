@@ -159,7 +159,7 @@ const Footer = () => {
                         <p className="flex items-center gap-2">
                             Designed & Developed by
                             <a
-                                href="https://bidayalab.com"
+                                href="https://bidayalab.vercel.app"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="text-[#F9F5F2] hover:text-white font-semibold transition-colors"
